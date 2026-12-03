@@ -48,13 +48,17 @@
   <img src="https://img.shields.io/badge/GODOT-000000?style=for-the-badge&logo=godotengine&logoColor=white" />
   <img src="https://img.shields.io/badge/LÖVE2D-000000?style=for-the-badge&logo=lua&logoColor=white" />
 </p>
-
 ---
 
-## ⚔ Codewars Profile
+## ⚔️ Codewars Profile
 
 <p align="center">
-  [![Github Readme Codewars](https://codewars-stats-ignacio-cuadra.vercel.app/?username=Owlondrugsmobile)](https://github.com/ignacio-cuadra/github-readme-codewars)
+  <a href="https://www.codewars.com/users/Owlondrugsmobile">
+    <img
+      src="https://www.codewars.com/users/Owlondrugsmobile/badges/large"
+      alt="Codewars Badge"
+    />
+  </a>
 </p>
 
 ---
